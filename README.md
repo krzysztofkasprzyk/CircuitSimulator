@@ -1,6 +1,12 @@
-# RelayLab · Interactive relay circuit simulator
+# RelayLab · Interactive Relay Circuit Simulator
 
 Draw a relay circuit, toggle a switch and watch the active current path turn red. RelayLab runs in a browser and models contacts, coils, timers and connections across multiple sheets.
+
+**Technology stack** · JavaScript, HTML, CSS, JSON, Node.js tests
+
+## How it works
+
+Close a switch in the simulator and follow the highlighted current path. A powered coil can change contacts elsewhere in the drawing, including on another sheet. The model stores connections and component state while the simulator evaluates their behavior over time.
 
 ![RelayLab editor](relaylab-preview.png)
 
