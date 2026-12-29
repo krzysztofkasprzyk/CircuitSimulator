@@ -1,4 +1,22 @@
-# RelayLab — symulator obwodów przekaźnikowych
+# RelayLab · Interactive relay circuit simulator
+
+Draw a relay circuit, toggle a switch and watch the active current path turn red. RelayLab runs in a browser and models contacts, coils, timers and connections across multiple sheets.
+
+![RelayLab editor](relaylab-preview.png)
+
+## Try a circuit
+
+1. Download the repository and open [index.html](index.html) locally in a modern browser.
+2. Load the [interlock example](przykladowy-uklad-blokady.json) and switch to simulation mode.
+3. Change an input and follow the highlighted path through the contacts.
+
+## Verify the engine
+
+Run `node tests/simulator.test.js` from the repository root. The [engine tests](tests/simulator.test.js) run without a browser. See the [requirements matrix](DOKUMENTACJA_WYMAGAN.md) for the model assumptions.
+
+---
+
+## RelayLab — symulator obwodów przekaźnikowych
 
 RelayLab jest działającym offline, przeglądarkowym edytorem i dyskretnym symulatorem obwodów sterowniczych. Interfejs ma biały arkusz, czarne symbole i przewody oraz czerwone oznaczenie wyłącznie aktywnej drogi prądu.
 
